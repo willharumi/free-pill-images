@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Free pill images
+message: If you use these images, please credit pill.gallery.
+type: dataset
+authors:
+  - name: pill.gallery
+    website: https://pill.gallery
+url: https://pill.gallery/api/
+license: CC-BY-4.0
