@@ -1,6 +1,6 @@
 # Free pill images
 
-5,544 pictures of US prescription and over the counter pills, free to use with credit. Each one is drawn from FDA label data to the same standard: same light, same angle, same background.
+5,710 pictures of US prescription and over the counter pills, free to use with credit. Each one is drawn from FDA label data to the same standard: same light, same angle, same background.
 
 <table>
 <tr><td align="center" width="25%"><img src="https://pill.gallery/img/lisinopril-20.jpg" width="180" alt="Pink Lisinopril 20 mg, imprint LUPIN 20"><br>Lisinopril 20 mg<br><code>LUPIN 20</code></td><td align="center" width="25%"><img src="https://pill.gallery/img/amoxicillin-500.jpg" width="180" alt="Blue & Pink Amoxicillin 500 mg, imprint A 45"><br>Amoxicillin 500 mg<br><code>A 45</code></td><td align="center" width="25%"><img src="https://pill.gallery/img/nitroglycerin-9-tcl1223.jpg" width="180" alt="Green and clear yellow Nitroglycerin ER 9 mg, imprint TCL 1223"><br>Nitroglycerin ER 9 mg<br><code>TCL 1223</code></td><td align="center" width="25%"><img src="https://pill.gallery/img/dexamethasone-6-par129.jpg" width="180" alt="Green Dexamethasone 6 mg, imprint par 129"><br>Dexamethasone 6 mg<br><code>par 129</code></td></tr>
